@@ -1,5 +1,18 @@
-# Section D — Correction note
+# Section D — Independent test and correction record (student must complete)
 
-The first draft used brittle string splitting to extract an order ID, so an input without a '#' marker or without an ID could crash. It also called the refund tool regardless of whether the order lookup succeeded, and did not use the first observation to decide the next action.
+The corrected example currently demonstrates safeguards for order-ID parsing, missing IDs, unknown orders, and skipping the refund-eligibility tool when order verification fails.
 
-The corrected version uses regular-expression parsing and returns a clear message when the ID is missing. It checks the first tool result before attempting the eligibility lookup, handles tool failures and unknown orders, and bases the final response on the observations. Run the corrected script locally and capture your own terminal screenshot; make sure you understand and can explain the changes.
+**Before submission, perform the required Step 2 without AI:**
+1. Run `python Section_D/ai_original_code.py` and `python Section_D/corrected_code.py`.
+2. Try at least one additional input or test case of your own.
+3. Record the actual bug/limitation you observed, the code you personally changed, and the result after rerunning it.
+
+Use your own truthful 3–4 line note below. Do not leave this template unchanged and do not claim tests or edits you did not personally perform.
+
+**My test case:** [write the input you personally tested]
+
+**Observed issue:** [describe what actually happened]
+
+**My correction:** [describe the change you personally made]
+
+**Retest result:** [record the actual output/result]
